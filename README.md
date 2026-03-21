@@ -1,2 +1,2 @@
-# McJavaCDT-1.21.11-Fabric
+# Servidor
 Server de Minecraft Java criado para os Colegas de Trabalho
